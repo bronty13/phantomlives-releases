@@ -19,6 +19,18 @@
     <description>Daily media intake, organization and day reports.</description>
     <language>en</language>
         <item>
+            <title>PurplePath 1.0.3851</title>
+            <pubDate>Mon, 30 Nov 2026 00:53:54 +0000</pubDate>
+            <sparkle:version>3851.366dce8a</sparkle:version>
+            <sparkle:shortVersionString>1.0.3851</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[See CHANGELOG.md for details.]]></description>
+            <enclosure
+                url="https://github.com/bronty13/phantomlives-releases/releases/download/purplepath-v1.0.3851/PurplePath-1.0.3851.zip"
+                sparkle:edSignature="S67RWXztQN1BPWIvEkH25WNhHu6UjteFkuR6cf8OmQo/ulymoDY70sI219yHCbYc1n2ifbe/ox6y5NHepnHuDw==" length="24979373"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>PurplePath 1.0.3844</title>
             <pubDate>Sun, 29 Nov 2026 22:50:56 +0000</pubDate>
             <sparkle:version>3844.7c97b5c9</sparkle:version>
