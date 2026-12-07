@@ -14,5 +14,17 @@
     <link>https://raw.githubusercontent.com/bronty13/phantomlives-releases/main/PurpleSunny/appcast.xml</link>
     <description>Status, trends, jobs, logs and remote commands for a managed Mac.</description>
     <language>en</language>
+        <item>
+            <title>PurpleSunny 1.0.3904</title>
+            <pubDate>Mon, 07 Dec 2026 13:38:32 +0000</pubDate>
+            <sparkle:version>3904.f6f215a1</sparkle:version>
+            <sparkle:shortVersionString>1.0.3904</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[See CHANGELOG.md for details.]]></description>
+            <enclosure
+                url="https://github.com/bronty13/phantomlives-releases/releases/download/purplesunny-v1.0.3904/PurpleSunny-1.0.3904.zip"
+                sparkle:edSignature="Il3LqmR4jnXiAYaahnpIyEj8flKsgu/BB5Tap31qFdtB04OWjFQp0il/QvsLKoOT1xgtWrTT2o9F3TDuXadDAg==" length="4281137"
+                type="application/octet-stream" />
+        </item>
   </channel>
 </rss>
