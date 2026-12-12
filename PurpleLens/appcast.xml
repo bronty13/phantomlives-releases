@@ -15,6 +15,18 @@
           signature pair is part of the trust chain. New entries go above old ones.
         -->
         <item>
+            <title>PurpleLens 1.0.3915</title>
+            <pubDate>Sat, 12 Dec 2026 07:23:42 +0000</pubDate>
+            <sparkle:version>3915.3bfabf61</sparkle:version>
+            <sparkle:shortVersionString>1.0.3915</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[See CHANGELOG.md for details.]]></description>
+            <enclosure
+                url="https://github.com/bronty13/phantomlives-releases/releases/download/purplelens-v1.0.3915/PurpleLens-1.0.3915.zip"
+                sparkle:edSignature="xMLide+TNuOj6m+pBTnC3vOKHhwN8D4YxoxZVzogA2wITmE89ASOV6hTKLjfWLhRpMNjEcvRC4Ccih+q1q10Dg==" length="21303382"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>PurpleLens 1.0.3863</title>
             <pubDate>Mon, 30 Nov 2026 04:20:41 +0000</pubDate>
             <sparkle:version>3863.fb1a0434</sparkle:version>
