@@ -19,6 +19,18 @@
           (No <item> yet — the first Sparkle-enabled build is the baseline.)
         -->
         <item>
+            <title>PurpleMirror 1.39.3941</title>
+            <pubDate>Fri, 18 Dec 2026 03:47:01 +0000</pubDate>
+            <sparkle:version>3941.12cfc580</sparkle:version>
+            <sparkle:shortVersionString>1.39.3941</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[See CHANGELOG.md for details.]]></description>
+            <enclosure
+                url="https://github.com/bronty13/phantomlives-releases/releases/download/purplemirror-v1.39.3941/PurpleMirror-1.39.3941.zip"
+                sparkle:edSignature="BnWldiMEa8X7MMfZibvko3SsGUYxRnk/SEtlO1GO0JQHRS86iJxd3tLh07iTTvl+GWjT+PGSPyLs4ASrsr2PDA==" length="2686877"
+                type="application/octet-stream" />
+        </item>
+        <item>
             <title>PurpleMirror 1.38.3663</title>
             <pubDate>Thu, 12 Nov 2026 01:09:31 +0000</pubDate>
             <sparkle:version>3663.5342f446</sparkle:version>
